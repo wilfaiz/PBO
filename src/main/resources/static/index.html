@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Review System</title>
+    <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+    <main class="page">
+    
+        <section class="hero">
+            <div class="overlay-card">
+                <h2>Travel Experience Review</h2>
+
+                <form id="guestForm" class="guest-form">
+                    <input id="name" type="text" placeholder="Nama Pengunjung" maxlength="100" required />
+                    <input id="email" type="email" placeholder="Kota Asal" maxlength="120" required />
+                    <textarea id="message" rows="4" placeholder="Bagikan pengalaman wisata Anda" required></textarea>
+                    <button type="submit">Kirim Review</button>
+                </form>
+
+                <button id="viewMessagesBtn" class="link-btn" type="button">View Messages</button>
+                <div id="status" class="status"></div>
+            </div>
+        </section>
+
+        <section class="messages-section">
+            <div class="section-head">
+                <h3>Recent Messages</h3>
+                <span id="countBadge">0 messages</span>
+            </div>
+
+            <div id="messages" class="messages-grid"></div>
+        </section>
+    </main>
+
+    <script src="/app.js"></script>
+</body>
+</html>
